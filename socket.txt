@@ -1,0 +1,5 @@
+IO = server
+socket = singl user
+
+on = evernt listion karna 
+emit = event fire karna 
